@@ -41,6 +41,7 @@ The company has the following departments:
 -	Business contacts.
 
 The company has not yet completed a comprehensive GDPR compliance assessment.
+
 6. Project Objective
 The objective of this project is to assess EuroShop's personal data processing activities, identify privacy risks and develop appropriate GDPR compliance documentation.
 Disclaimer: EuroShop is a fictional company created exclusively for educational and professional portfolio purposes.
